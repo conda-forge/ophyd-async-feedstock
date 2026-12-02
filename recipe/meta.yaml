@@ -1,5 +1,5 @@
 {% set name = "ophyd-async" %}
-{% set version = "0.21.6" %}
+{% set version = "0.22.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ophyd_async-{{ version }}.tar.gz
-  sha256: 5458948d60791694c2ca7496fb892250d9b406400f44728353d40158c83bfdc5
+  sha256: 5aed59ccd28c2305bb4d88dbd1fa2f760bd99de500e5e397e63448d92d9a524e
 
 build:
   noarch: python
